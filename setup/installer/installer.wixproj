@@ -4,6 +4,11 @@
 -->
 
 <Project Sdk="WixToolset.Sdk">
+
+  <PropertyGroup>
+    <AccelerateBuildsInVisualStudio>false</AccelerateBuildsInVisualStudio>
+  </PropertyGroup>
+
   <ItemGroup>
     <Content Include="wic_file_type_registration.wxi" />
     <Content Include="wic_registration.wxi" />
