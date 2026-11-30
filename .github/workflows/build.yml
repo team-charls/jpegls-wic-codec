@@ -61,7 +61,8 @@ jobs:
         uses: microsoft/setup-msbuild@30375c66a4eea26614e0d39710365f22f8b0af57 # v3.0.0
 
       - name: Restore NuGet packages
-        run: nuget restore jpegls-wic-codec.slnx
+        run: |
+          msbuild jpegls-wic-codec.slnx -t:Restore -p:Platform=${{ matrix.platform }} -p:RestorePackagesConfig=true
 
       - name: Build
         run: >

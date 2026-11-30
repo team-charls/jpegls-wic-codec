@@ -4,8 +4,8 @@
 -->
 <Project>
   <ItemGroup>
-    <PackageVersion Include="WixToolset.Bal.wixext" Version="7.0.0" />
-    <PackageVersion Include="WixToolset.Util.wixext" Version="7.0.0" />
+    <PackageVersion Include="WixToolset.Bal.wixext" Version="7.0.1" />
+    <PackageVersion Include="WixToolset.Util.wixext" Version="7.0.1" />
     <PackageVersion Include="Microsoft.Windows.CppWinRT" Version="3.0.260818.1" />
   </ItemGroup>
 </Project>

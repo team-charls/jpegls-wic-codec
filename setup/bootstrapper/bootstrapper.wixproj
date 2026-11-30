@@ -9,6 +9,10 @@
     <OutputName>JpegLSWicCodecSetup-$(Version)-$(Platform)</OutputName>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <AccelerateBuildsInVisualStudio>false</AccelerateBuildsInVisualStudio>
+  </PropertyGroup>
+
   <ItemGroup>
     <PackageReference Include="WixToolset.Bal.wixext" />
     <PackageReference Include="WixToolset.Util.wixext" />
